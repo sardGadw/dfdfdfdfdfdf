@@ -1,0 +1,24 @@
+telegram_csv_bot/
+├── main.py
+├── config.py
+├── bot/
+│   ├── __init__.py
+│   ├── handlers.py
+│   └── filters.py
+├── processors/
+│   ├── __init__.py
+│   ├── csv_processor.py
+│   └── data_analyzer.py
+├── generators/
+│   ├── __init__.py
+│   └── html_generator.py
+├── templates/
+│   └── report_template.html
+└── utils/
+    ├── __init__.py
+    ├── file_utils.py
+    └── time_utils.py
+
+
+
+    https://chat.deepseek.com/share/g9w2krwnxybiqlb4r6
